@@ -26,3 +26,9 @@ Integration with Home Assistant
     `payload_available: "Online"`  
     `payload_not_available: "Offline"`  
     `retain: true`  
+
+5. Extra information from Module, `Status` command (https://github.com/arendst/Sonoff-Tasmota/wiki/Commands)
+Type Status 0 or 1 , 2, 3, etc see (https://github.com/arendst/Sonoff-Tasmota/wiki/Commands) in module Tasmota Web Console:
+![tasmota_mqtt_config](https://user-images.githubusercontent.com/35450305/42132488-16dc0992-7d19-11e8-982c-8d940a8f560a.PNG)  
+
+
