@@ -27,7 +27,7 @@ Integration with Home Assistant
     `payload_not_available: "Offline"`  
     `retain: true`  
 
-5. Extra information from Module, `Status` command (https://github.com/arendst/Sonoff-Tasmota/wiki/Commands)
+5. Extra information from Module, using `Status` command (https://github.com/arendst/Sonoff-Tasmota/wiki/Commands)
 Type `Status 0 or 1 , 2, 3, etc see (https://github.com/arendst/Sonoff-Tasmota/wiki/Commands)` in module Tasmota Web Console:  
 ![stat](https://user-images.githubusercontent.com/35450305/42132722-bd2d3a24-7d1d-11e8-8687-c33cf6687373.PNG)  
 when you type `Status 0` module will return all additional data  
