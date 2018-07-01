@@ -2,7 +2,7 @@ Integration with Home Assistant
 
 1. Install MQTT broker and configure (ex. Mosquitto)  http://pihome.pl/2016/09/15/instalacja-mosquitto-mqtt-brokera-na-xxxpi/
 2. Configure MQTT in Home Assistant(HA), file configuration.yaml (https://www.home-assistant.io/addons/mosquitto/)
-3. Configure module:  
+3. Configure module to connect with broker:  
 ![tasmota_mqtt_config](https://user-images.githubusercontent.com/35450305/42132488-16dc0992-7d19-11e8-982c-8d940a8f560a.PNG)
 4. Create switch, light  in HA  
  
